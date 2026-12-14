@@ -346,9 +346,9 @@ footer{padding:22px max(5vw,16px);font:14px "Familjen Grotesk",sans-serif;color:
 const GH='https://github.com/';
 const projects=[
  {id:'espritmarket',name:'EspritMarket',ctx:'Projet intégré (PI) à ESPRIT · 2025 – 2026',tag:'1er prix du Bal des projets',
-  text:'Lauréat du 1er prix du Bal des projets d\'ESPRIT. Plateforme e-commerce intelligente pour la communauté ESPRIT : achat, vente, services et covoiturage entre étudiants. J\'y ai intégré 6 modèles de machine learning : recommandation de produits, estimation du temps de livraison, négociation, covoiturage et promotions panier.',
-  more:'Architecture microservices, notifications en temps réel par WebSocket, contrôle d\'accès JWT/RBAC, déploiement avec Docker, Kubernetes et Jenkins.',
-  stack:'Angular · Spring Boot · FastAPI · MongoDB · scikit-learn · Docker · Kubernetes',
+  text:'Lauréat du 1er prix du Bal des projets d\'ESPRIT. Plateforme e-commerce intelligente pour la communauté ESPRIT, réalisée en équipe : achat, vente, négociation, covoiturage, livraison et forum entre étudiants, avec 8 modèles de machine learning. J\'ai développé le module Livraison & SAV de bout en bout : API Spring Boot, espaces client, livreur et admin en Angular, réclamations et avis, tests unitaires JUnit.',
+  more:'J\'ai aussi construit le service IA qui estime le temps de livraison : itinéraire réel (OSRM) et météo en direct, Gradient Boosting avec une erreur moyenne de 1,35 min, et classification du risque météo (87 % d\'exactitude). Les autres modèles de l\'équipe couvrent la recommandation, la négociation, le covoiturage, le panier et le forum.',
+  stack:'Angular · TypeScript · Spring Boot · Spring Security (JWT/RBAC) · WebSocket · MongoDB · Python · FastAPI · scikit-learn · XGBoost · FAISS · Stripe · Docker · Kubernetes · Jenkins · GitHub Actions · Azure',
   links:[['Voir la publication LinkedIn','https://www.linkedin.com/feed/update/urn:li:activity:7459685867562061824/'],['Code sur GitHub',GH+'eyaweslati79/Esprit-Market']],
   video:['espritmarket-demo','Démo complète de la plateforme (2 min 46)'],
   shots:[['espritmarket-offre','Négociation : faire une offre au vendeur'],['espritmarket-admin-livraisons','Back-office : suivi des livraisons']],
@@ -392,7 +392,7 @@ document.getElementById('list').innerHTML=projects.slice(1).map(card).join('');
 const S={cv:['CV','CV_Eya_Weslati.pdf'],emv:['Chatbot EMV','#emv'],em:['EspritMarket','#espritmarket'],pc:['ParentConnect','#parentconnect'],card:['Cardify','#cardify'],skills:['Compétences','#competences'],contact:['Contact','#contact'],parc:['Parcours','#parcours']};
 const QA=[
  {q:'Qui êtes-vous ?',a:'Je suis élève ingénieure en génie logiciel à ESPRIT [parc]. Je travaille sur tout le chemin d\'une application : l\'API, l\'interface, l\'IA et le déploiement. Mon dernier stage m\'a fait construire seule un chatbot RAG complet chez TELNET [emv].',s:['parc','emv']},
- {q:'Qu\'avez-vous construit en IA ?',a:'Un chatbot RAG qui répond sur 558 pages de spécifications EMV en ~2,2 s, avec 90 % de bonnes réponses sur 30 questions de test [emv]. Et 6 modèles de machine learning intégrés à une plateforme e-commerce : recommandation, temps de livraison, négociation [em].',s:['emv','em']},
+ {q:'Qu\'avez-vous construit en IA ?',a:'Un chatbot RAG qui répond sur 558 pages de spécifications EMV en ~2,2 s, avec 90 % de bonnes réponses sur 30 questions de test [emv]. Et, sur EspritMarket, le service qui prédit le temps de livraison à partir de l\'itinéraire et de la météo, dans une plateforme d\'équipe qui compte 8 modèles [em].',s:['emv','em']},
  {q:'Quelle est votre stack ?',a:'Java/Spring Boot et Python/FastAPI côté back-end, Angular et Flutter côté interface, MongoDB, PostgreSQL et Qdrant pour les données, Docker, Kubernetes, Azure et AWS pour le déploiement [skills].',s:['skills','em']},
  {q:'Travaillez-vous en équipe ?',a:'Oui. Sur ParentConnect, en équipe de 6, j\'ai pris en charge le microservice Events dans une architecture microservices [pc]. EspritMarket, notre grand projet d\'équipe, a remporté le 1er prix du Bal des projets d\'ESPRIT [em].',s:['pc','em']},
  {q:'Êtes-vous disponible ?',a:'Je cherche un stage de fin d\'études (PFE) en Full Stack, IA ou DevOps. Écrivez-moi à aweslati95@gmail.com ou sur LinkedIn [contact].',s:['contact','cv']}
